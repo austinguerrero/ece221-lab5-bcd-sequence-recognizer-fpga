@@ -6,7 +6,8 @@
 Rebuilt the Design Project 4 recognizer in Quartus with three dff primitives, verified every state transition in Questa and ran it on the DE2-115 in 10 of 114,480 logic elements, with slide switches for the inputs and LEDs for the state.
 
 ## Report
-- 📄 [Full report (PDF)](Guerrero_ECE221_Lab5_Memory_Units_Sequential_Systems.pdf)
+- [Full report (PDF)](Guerrero_ECE221_Lab5_Memory_Units_Sequential_Systems.pdf)
+- Revised December 2026; corrections are listed in the report’s Revision Notes.
 
 ## Figures
 
